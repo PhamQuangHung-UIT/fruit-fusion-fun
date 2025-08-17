@@ -1,0 +1,7 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/global-style.uss?fileID=7433441132597879392&amp;guid=f109b89f01f5bc547ab4f1d77a9651fa&amp;type=3#global-style" />
+    <engine:VisualElement style="flex-grow: 1; align-items: stretch; justify-content: flex-end; background-image: url(&quot;project://database/Assets/Texture2D/BG_.png?fileID=2800000&amp;guid=9fab72b6e98338d4e8aea3298a8abe0d&amp;type=3#BG_&quot;);">
+        <engine:VisualElement name="box" style="background-image: url(&quot;project://database/Assets/Texture2D/box_0.png?fileID=2800000&amp;guid=7f7e40a4de2c08c409a54795dfdcceb5&amp;type=3#box_0&quot;); height: 400px;" />
+        <engine:VisualElement name="pedestal" style="height: 120px; background-image: url(&quot;project://database/Assets/Texture2D/pedestal.png?fileID=2800000&amp;guid=29d6a53bb02f8a147b560a055fd58584&amp;type=3#pedestal&quot;);" />
+    </engine:VisualElement>
+</engine:UXML>

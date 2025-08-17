@@ -1,0 +1,144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43b0ed17fb29fba18b35a7f662c470f8, type: 3}
+  m_Name: SoundDatabase
+  m_EditorClassIdentifier:
+  circleMergerSound:
+  - clip: {fileID: 8300000, guid: a214f1f567c4e2a48b5f44ba7749f9dc, type: 3}
+    channel: 2
+    volume: 1
+    loop: 1
+    delay: 0
+  - clip: {fileID: 8300000, guid: cf4276b3960966e45be57f58bb8b3ebd, type: 3}
+    channel: 2
+    volume: 1
+    loop: 0
+    delay: 0
+  - clip: {fileID: 8300000, guid: cf4276b3960966e45be57f58bb8b3ebd, type: 3}
+    channel: 2
+    volume: 1
+    loop: 0
+    delay: 0
+  - clip: {fileID: 8300000, guid: cf4276b3960966e45be57f58bb8b3ebd, type: 3}
+    channel: 2
+    volume: 1
+    loop: 0
+    delay: 0
+  - clip: {fileID: 8300000, guid: cf4276b3960966e45be57f58bb8b3ebd, type: 3}
+    channel: 2
+    volume: 1
+    loop: 0
+    delay: 0
+  - clip: {fileID: 8300000, guid: a214f1f567c4e2a48b5f44ba7749f9dc, type: 3}
+    channel: 2
+    volume: 1
+    loop: 0
+    delay: 0
+  - clip: {fileID: 8300000, guid: 0697762ace4014c498adf70da95beb92, type: 3}
+    channel: 2
+    volume: 0.6
+    loop: 0
+    delay: 0
+  - clip: {fileID: 8300000, guid: bdc7f9a662588034e96529fb8e4040c5, type: 3}
+    channel: 2
+    volume: 0.6
+    loop: 0
+    delay: 0
+  - clip: {fileID: 8300000, guid: e2a3de4ebcdccb043aa7d2d81b63f20a, type: 3}
+    channel: 2
+    volume: 0.6
+    loop: 0
+    delay: 0
+  - clip: {fileID: 8300000, guid: a214f1f567c4e2a48b5f44ba7749f9dc, type: 3}
+    channel: 2
+    volume: 1
+    loop: 0
+    delay: 0
+  - clip: {fileID: 8300000, guid: cf4276b3960966e45be57f58bb8b3ebd, type: 3}
+    channel: 2
+    volume: 1
+    loop: 0
+    delay: 0
+  - clip: {fileID: 8300000, guid: a214f1f567c4e2a48b5f44ba7749f9dc, type: 3}
+    channel: 2
+    volume: 1
+    loop: 0
+    delay: 0
+  - clip: {fileID: 8300000, guid: a214f1f567c4e2a48b5f44ba7749f9dc, type: 3}
+    channel: 2
+    volume: 1
+    loop: 0
+    delay: 0
+  - clip: {fileID: 8300000, guid: cf4276b3960966e45be57f58bb8b3ebd, type: 3}
+    channel: 2
+    volume: 1
+    loop: 0
+    delay: 0
+  circleDropSound:
+    clip: {fileID: 8300000, guid: ce55e941ea9a2344aaf1049ffea9d3e6, type: 3}
+    channel: 2
+    volume: 1
+    loop: 0
+    delay: 0
+  circleColliderSound:
+    clip: {fileID: 8300000, guid: ef19f3c69746ab747b6de06baba32141, type: 3}
+    channel: 2
+    volume: 0.7
+    loop: 0
+    delay: 0
+  clickButtonSound:
+    clip: {fileID: 8300000, guid: 4d662deeeb72f58439b4631fe2a1adb2, type: 3}
+    channel: 2
+    volume: 1
+    loop: 0
+    delay: 0
+  lstMusicIngame:
+  - clip: {fileID: 8300000, guid: c3b16fde8b24bdd4db9f47e2814b2615, type: 3}
+    channel: 1
+    volume: 0.4
+    loop: 1
+    delay: 0
+  lstSoundUpgradeFruit:
+  - clip: {fileID: 8300000, guid: a214f1f567c4e2a48b5f44ba7749f9dc, type: 3}
+    channel: 2
+    volume: 1
+    loop: 0
+    delay: 0
+  - clip: {fileID: 8300000, guid: cf4276b3960966e45be57f58bb8b3ebd, type: 3}
+    channel: 2
+    volume: 1
+    loop: 1
+    delay: 0
+  lstSoundBoom:
+  - clip: {fileID: 8300000, guid: 0a33cd864da96f04fa3107074cc5a681, type: 3}
+    channel: 2
+    volume: 1
+    loop: 0
+    delay: 0
+  lstSoundShake:
+  - clip: {fileID: 8300000, guid: 21c894e974ba57743b7f7062f4e10653, type: 3}
+    channel: 2
+    volume: 1
+    loop: 0
+    delay: 0
+  soundLose:
+    clip: {fileID: 8300000, guid: 3339d6a91c9334e4fa92af1a1862f60c, type: 3}
+    channel: 1
+    volume: 1
+    loop: 0
+    delay: 0
+  pressSwitchTheme:
+    clip: {fileID: 8300000, guid: a1fcf48d12751c04a8da17ce3d2b3680, type: 3}
+    channel: 2
+    volume: 1
+    loop: 0
+    delay: 0

@@ -1,0 +1,15 @@
+Fruit6.png
+size:1024,512
+filter:Linear,Linear
+pma:true
+apple
+bounds:2,2,457,493
+offsets:1,1,459,495
+emotion_insideBox
+bounds:694,374,186,121
+emotion_lose
+bounds:461,182,214,112
+emotion_merge
+bounds:461,296,231,199
+emotion_wait
+bounds:461,59,186,121

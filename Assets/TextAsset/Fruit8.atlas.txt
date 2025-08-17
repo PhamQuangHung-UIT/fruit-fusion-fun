@@ -1,0 +1,13 @@
+Fruit8.png
+size:1024,1024
+filter:Linear,Linear
+pma:true
+coconut
+bounds:2,230,650,652
+offsets:1,1,652,654
+emotion_lose
+bounds:654,715,282,167
+emotion_merge
+bounds:2,2,319,226
+emotion_wait
+bounds:323,65,285,163

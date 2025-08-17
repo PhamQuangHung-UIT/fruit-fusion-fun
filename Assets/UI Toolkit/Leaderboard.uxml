@@ -1,0 +1,9 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/global-style.uss?fileID=7433441132597879392&amp;guid=f109b89f01f5bc547ab4f1d77a9651fa&amp;type=3#global-style" />
+    <engine:VisualElement style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Texture2D/BG_.png?fileID=2800000&amp;guid=9fab72b6e98338d4e8aea3298a8abe0d&amp;type=3#BG_&quot;); align-items: stretch; padding-right: 8px; padding-left: 8px;">
+        <engine:VisualElement class="frame-title" style="width: 270px; align-self: center;">
+            <engine:Label text="Leaderboard" />
+        </engine:VisualElement>
+        <engine:ListView style="flex-grow: 1;" />
+    </engine:VisualElement>
+</engine:UXML>

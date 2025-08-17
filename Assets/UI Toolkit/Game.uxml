@@ -1,0 +1,48 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/global-style.uss?fileID=7433441132597879392&amp;guid=f109b89f01f5bc547ab4f1d77a9651fa&amp;type=3#global-style" />
+    <engine:VisualElement style="flex-grow: 1; align-items: center; justify-content: center;">
+        <engine:Button icon-image="project://database/Assets/Texture2D/icon_setting.png?fileID=2800000&amp;guid=242376b78270ce14fb75ced22409dd5b&amp;type=3#icon_setting" name="setting-button" style="position: absolute; top: 8px; right: 12px; background-image: url(&quot;project://database/Assets/Texture2D/button_0.png?fileID=2800000&amp;guid=1477279786d891a4db251db04fd4f3a7&amp;type=3#button_0&quot;); width: 40px; height: 40px;" />
+        <engine:Button icon-image="project://database/Assets/Texture2D/icon_crown_.png?fileID=2800000&amp;guid=9b3856ad5d9d242499f2e78c606ce5da&amp;type=3#icon_crown_" name="leaderboard-button" style="position: absolute; top: 8px; right: 56px; background-image: url(&quot;project://database/Assets/Texture2D/button_0.png?fileID=2800000&amp;guid=1477279786d891a4db251db04fd4f3a7&amp;type=3#button_0&quot;); width: 40px; height: 40px;" />
+        <engine:Label text="99999" name="score-label" style="position: absolute; right: 100px; top: 8px; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; -unity-text-align: middle-center; height: 40px; width: 80px; background-image: url(&quot;project://database/Assets/Texture2D/button_long.png?fileID=2800000&amp;guid=6ae81505656a2424f94a838182714dba&amp;type=3#button_long&quot;); -unity-font-style: bold; color: rgb(243, 230, 201);" />
+        <engine:VisualElement name="next-fruit" style="position: absolute; top: 72px; right: 12px; align-items: center;">
+            <engine:VisualElement style="flex-grow: 1; width: 40px; height: 40px; background-image: url(&quot;project://database/Assets/Texture2D/button_bubble.png?fileID=2800000&amp;guid=c9376f839d21ef949b2424c0788b3e3d&amp;type=3#button_bubble&quot;); padding-top: 4px; padding-right: 4px; padding-bottom: 4px; padding-left: 4px;">
+                <engine:VisualElement name="fruit-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Texture2D/apple_whiteStroke.png?fileID=2800000&amp;guid=95bdd57bd0c3d2d48886cd0029009826&amp;type=3#apple_whiteStroke&quot;);" />
+            </engine:VisualElement>
+            <engine:Label text="Next" class="spacing-0" style="-unity-text-align: upper-center; -unity-font-style: bold; color: rgb(95, 61, 39); margin-top: 2px;" />
+        </engine:VisualElement>
+        <engine:VisualElement name="powers" style="position: absolute; left: 0; top: 0; height: 180px; width: 60px; align-items: center; justify-content: space-evenly;">
+            <engine:VisualElement name="bomb-button" class="item-using-button" style="width: 40px; height: 40px; background-image: url(&quot;project://database/Assets/Texture2D/button_bubble.png?fileID=2800000&amp;guid=c9376f839d21ef949b2424c0788b3e3d&amp;type=3#button_bubble&quot;); padding-top: 4px; padding-right: 4px; padding-bottom: 4px; padding-left: 4px;">
+                <engine:VisualElement name="icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Texture2D/icon_bomb.png?fileID=2800000&amp;guid=fa0684db4e84e6942a630edd39d44af0&amp;type=3#icon_bomb&quot;);" />
+                <engine:Label text="0" name="amount" class="spacing-0 item-label" />
+            </engine:VisualElement>
+            <engine:VisualElement name="shuffle-button" class="item-using-button" style="width: 40px; height: 40px; background-image: url(&quot;project://database/Assets/Texture2D/button_bubble.png?fileID=2800000&amp;guid=c9376f839d21ef949b2424c0788b3e3d&amp;type=3#button_bubble&quot;); padding-top: 4px; padding-right: 4px; padding-bottom: 4px; padding-left: 4px;">
+                <engine:VisualElement name="icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Texture2D/icon_shuffle.png?fileID=2800000&amp;guid=2149d444a0a589647aefa3128df1421d&amp;type=3#icon_shuffle&quot;);" />
+                <engine:Label text="0" name="amount" class="spacing-0 item-label" />
+            </engine:VisualElement>
+            <engine:VisualElement name="fruit-bomb-button" class="item-using-button" style="width: 40px; height: 40px; background-image: url(&quot;project://database/Assets/Texture2D/button_bubble.png?fileID=2800000&amp;guid=c9376f839d21ef949b2424c0788b3e3d&amp;type=3#button_bubble&quot;); padding-top: 4px; padding-right: 4px; padding-bottom: 4px; padding-left: 4px;">
+                <engine:VisualElement name="icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Texture2D/icon_fruit_bomb.png?fileID=2800000&amp;guid=df58b0ee9c2f1e7458900f8df252e632&amp;type=3#icon_fruit_bomb&quot;);" />
+                <engine:Label text="0" name="amount" class="spacing-0 item-label" />
+            </engine:VisualElement>
+        </engine:VisualElement>
+    </engine:VisualElement>
+    <engine:VisualElement name="game-over-panel" style="flex-grow: 1; position: absolute; width: 100%; height: 100%; align-items: center; justify-content: center; flex-direction: column; background-color: rgba(0, 0, 0, 0.5); display: none;">
+        <engine:VisualElement style="width: 180px; height: 220px; background-image: url(&quot;project://database/Assets/Texture2D/BG.png?fileID=2800000&amp;guid=d30b4354a46590e41ac9d119f24c1619&amp;type=3#BG&quot;); border-top-left-radius: 32px; border-top-right-radius: 32px; border-bottom-right-radius: 32px; border-bottom-left-radius: 32px; align-items: center; justify-content: center;">
+            <engine:VisualElement name="frame" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Texture2D/frame_lose.png?fileID=2800000&amp;guid=000bf6be419913a4b9242ef7279a031f&amp;type=3#frame_lose&quot;); position: absolute; width: 100%; height: 100%;" />
+            <engine:Label text="Game Over" class="default-label" style="bottom: 40px; font-size: 22px;" />
+            <engine:Label text="99999" name="score-label" style="position: absolute; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; -unity-text-align: middle-center; height: 40px; width: 80px; background-image: url(&quot;project://database/Assets/Texture2D/button_long.png?fileID=2800000&amp;guid=6ae81505656a2424f94a838182714dba&amp;type=3#button_long&quot;); -unity-font-style: bold; color: rgb(243, 230, 201);" />
+            <engine:Button icon-image="project://database/Assets/Texture2D/icon_retry2.png?fileID=2800000&amp;guid=8b1b23b292a820f4fbc7dbc0d9848cb2&amp;type=3#icon_retry2" name="retry-button" style="position: relative; background-image: url(&quot;project://database/Assets/Texture2D/button_0.png?fileID=2800000&amp;guid=1477279786d891a4db251db04fd4f3a7&amp;type=3#button_0&quot;); width: 40px; height: 40px; top: 40px; flex-shrink: 1;" />
+        </engine:VisualElement>
+    </engine:VisualElement>
+    <engine:VisualElement name="pause-panel" style="flex-grow: 1; position: absolute; width: 100%; height: 100%; align-items: center; justify-content: center; flex-direction: column; background-color: rgba(0, 0, 0, 0.5); display: none;">
+        <engine:VisualElement style="width: 160px; background-image: url(&quot;project://database/Assets/Texture2D/BG.png?fileID=2800000&amp;guid=d30b4354a46590e41ac9d119f24c1619&amp;type=3#BG&quot;); border-top-left-radius: 32px; border-top-right-radius: 32px; border-bottom-right-radius: 32px; border-bottom-left-radius: 32px; align-items: center;">
+            <engine:VisualElement name="frame" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Texture2D/frame_lose.png?fileID=2800000&amp;guid=000bf6be419913a4b9242ef7279a031f&amp;type=3#frame_lose&quot;); position: absolute; width: 100%; height: 100%;" />
+            <engine:Label text="Pause" class="default-label" style="font-size: 22px; margin-top: 30px;" />
+            <engine:VisualElement style="flex-direction: row; justify-content: space-between; width: 100px; margin-top: 16px;">
+                <engine:Toggle name="sound-toggle" value="false" />
+                <engine:Toggle name="music-toggle" />
+            </engine:VisualElement>
+            <engine:Button text="Home" icon-image="project://database/Assets/Resources/icons/icon_home.png?fileID=2800000&amp;guid=fa5f5c9d4dd9255488cfeb3636b849e7&amp;type=3#icon_home" name="home-button" class="custom-button" />
+            <engine:Button text="Resume" icon-image="project://database/Assets/Texture2D/icon_continue.png?fileID=2800000&amp;guid=f7fbfd6282ddc784bac471e7705f219a&amp;type=3#icon_continue" name="resume-button" class="custom-button" style="margin-bottom: 20px;" />
+        </engine:VisualElement>
+    </engine:VisualElement>
+</engine:UXML>

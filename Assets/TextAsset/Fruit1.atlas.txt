@@ -1,0 +1,17 @@
+Fruit1.png
+size:256,256
+filter:Linear,Linear
+pma:true
+emotion_drop
+bounds:157,153,66,34
+emotion_insideBox
+bounds:2,2,65,31
+emotion_lose
+bounds:69,46,73,32
+emotion_merge
+bounds:157,189,73,33
+emotion_wait
+bounds:2,35,65,43
+fruit_1
+bounds:2,80,153,142
+offsets:2,1,156,145

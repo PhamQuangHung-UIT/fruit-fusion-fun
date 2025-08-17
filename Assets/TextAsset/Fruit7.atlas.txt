@@ -1,0 +1,13 @@
+Fruit7.png
+size:1024,1024
+filter:Linear,Linear
+pma:true
+emotion_insideBox
+bounds:588,677,213,163
+emotion_lose
+bounds:2,2,228,118
+emotion_merge
+bounds:2,122,245,147
+peach
+bounds:2,271,584,569
+offsets:2,1,587,571

@@ -1,0 +1,195 @@
+.unity-button--with-icon-only {
+    padding-left: 8px;
+    padding-right: 8px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    align-items: stretch;
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top-width: 0;
+    border-bottom-width: 0;
+    background-color: rgba(0, 0, 0, 0);
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.unity-button--with-icon-only > Image {
+}
+
+.unity-button--with-icon-only:hover {
+    padding-left: 8px;
+    padding-right: 8px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    align-items: stretch;
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top-width: 0;
+    border-bottom-width: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    -unity-background-image-tint-color: rgb(205, 205, 205);
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.spacing-0 {
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.play-button {
+    transition-property: scale;
+    transition-duration: 0.8s;
+    transition-timing-function: ease-in-out-elastic;
+    width: 223px;
+    height: 80px;
+    background-image: url("project://database/Assets/Texture2D/button_long.png?fileID=2800000&guid=6ae81505656a2424f94a838182714dba&type=3#button_long");
+    background-color: rgba(0, 0, 0, 0);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    scale: 0 0;
+    transition-delay: 3s;
+}
+
+.play-button-show {
+    scale: 1 1;
+}
+
+.item-label {
+    -unity-font-style: bold;
+    position: absolute;
+    right: -2px;
+    bottom: -6px;
+    color: rgb(255, 255, 255);
+    -unity-text-outline-color: rgb(86, 47, 29);
+    -unity-text-outline-width: 0.8px;
+    font-size: 18px;
+    -unity-text-align: upper-right;
+    margin-right: 2px;
+}
+
+.item-using-button {
+}
+
+.default-label {
+    -unity-font-style: bold;
+    color: rgb(144, 98, 80);
+    font-size: 16px;
+    padding-top: 1px;
+    padding-right: 4px;
+    padding-bottom: 1px;
+    padding-left: 4px;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.frame-title {
+    background-image: url("project://database/Assets/Texture2D/frame_title.png?fileID=2800000&guid=911400616c0f6b94590275ece1b2c6d9&type=3#frame_title");
+    -unity-slice-left: 115;
+    -unity-slice-right: 115;
+    -unity-slice-scale: 0.4px;
+    flex-shrink: 1;
+    min-width: 120px;
+    -unity-font-style: bold;
+    color: rgb(123, 90, 39);
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+.frame-title > Label {
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+Toggle {
+    background-image: url("project://database/Assets/Texture2D/button_0.png?fileID=2800000&guid=1477279786d891a4db251db04fd4f3a7&type=3#button_0");
+    padding-top: 8px;
+    padding-right: 9px;
+    padding-bottom: 8px;
+    padding-left: 8px;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+#sound-toggle #unity-checkmark {
+    background-image: url("project://database/Assets/Texture2D/icon_sound.png?fileID=2800000&guid=f074a3a7b069e5b41a83f1250f0ec496&type=3#icon_sound");
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0);
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+#sound-toggle:checked #unity-checkmark {
+    background-image: url("project://database/Assets/Texture2D/icon_soungOff.png?fileID=2800000&guid=6e626adde5dcf88489b380924a719d08&type=3#icon_soungOff");
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0);
+}
+
+#music-toggle #unity-checkmark {
+    background-image: url("project://database/Assets/Texture2D/icon_BGM.png?fileID=2800000&guid=7ce3a88887ce20747b4cd458a359da35&type=3#icon_BGM");
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0);
+}
+
+#music-toggle:checked #unity-checkmark {
+    background-image: url("project://database/Assets/Texture2D/icon_BGMoff.png?fileID=2800000&guid=a6a6b361303252a44818e600b9b24fdf&type=3#icon_BGMoff");
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.custom-button {
+    padding-top: 8px;
+    padding-right: 4px;
+    padding-bottom: 8px;
+    padding-left: 4px;
+    margin-top: 8px;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    background-color: rgba(188, 188, 188, 0);
+    background-image: url("project://database/Assets/Texture2D/button_long.png?fileID=2800000&guid=6ae81505656a2424f94a838182714dba&type=3#button_long");
+    -unity-slice-left: 50;
+    -unity-slice-right: 50;
+    -unity-slice-scale: 0.5px;
+    color: rgb(253, 230, 198);
+    -unity-font-style: bold;
+    font-size: 14px;
+    width: 120px;
+    justify-content: flex-start;
+}
+
+.custom-button > .unity-button__image {
+    width: 32px;
+    height: 32px;
+    padding-top: 4px;
+    padding-right: 4px;
+    padding-bottom: 4px;
+    padding-left: 4px;
+    -unity-background-scale-mode: stretch-to-fill;
+    -unity-background-image-tint-color: rgb(250, 226, 176);
+    margin-left: 8px;
+}

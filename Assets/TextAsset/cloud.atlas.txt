@@ -1,0 +1,14 @@
+cloud.png
+size:512,256
+filter:Linear,Linear
+pma:true
+Group 2
+bounds:2,39,273,171
+eyes
+bounds:277,194,16,16
+mouth
+bounds:2,2,17,14
+shy1
+bounds:2,18,27,19
+shy2
+bounds:2,18,27,19

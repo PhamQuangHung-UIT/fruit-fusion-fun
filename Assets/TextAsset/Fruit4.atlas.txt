@@ -1,0 +1,17 @@
+Fruit4.png
+size:512,512
+filter:Linear,Linear
+pma:true
+emotion_drop
+bounds:2,75,162,70
+emotion_insideBox
+bounds:166,97,117,48
+emotion_lose
+bounds:2,2,126,71
+emotion_merge
+bounds:318,402,125,80
+emotion_wait
+bounds:318,352,117,48
+mango
+bounds:2,147,314,335
+offsets:2,1,317,338

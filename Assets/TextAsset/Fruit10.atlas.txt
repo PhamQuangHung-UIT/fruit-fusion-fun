@@ -1,0 +1,13 @@
+Fruit10.png
+size:2048,1024
+filter:Linear,Linear
+pma:true
+emotion_insideBox
+bounds:1286,891,339,131
+emotion_lose
+bounds:880,864,404,158
+emotion_merge
+bounds:880,688,338,174
+pineapple
+bounds:2,2,876,1020
+offsets:1,1,878,1022

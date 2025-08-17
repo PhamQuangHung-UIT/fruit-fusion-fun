@@ -1,0 +1,14 @@
+Fruit9.png
+size:2048,1024
+filter:Linear,Linear
+pma:true
+emotion_insideBox
+bounds:1056,530,292,292
+emotion_lose
+bounds:751,175,328,283
+rotate:90
+emotion_merge
+bounds:751,505,303,317
+melon
+bounds:2,2,747,820
+offsets:1,1,749,822

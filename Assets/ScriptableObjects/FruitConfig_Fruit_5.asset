@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e794c62777caea1459b9432acdb670ce, type: 3}
+  m_Name: FruitConfig_Fruit_5
+  m_EditorClassIdentifier: 
+  fruitLevel: 4
+  fruitIcon: {fileID: 21300000, guid: ebaf50fd21018cb49afca6f0bd1ad903, type: 3}
+  fruitPrefab: {fileID: 8799020166505820648, guid: b84ee56866d6a904ca976ea78f03f8d1, type: 3}
+  lineCastColor: {r: 0.9215687, g: 0.5137255, b: 0.20392159, a: 1}
+  mergeScore: 25

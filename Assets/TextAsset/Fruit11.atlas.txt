@@ -1,0 +1,13 @@
+Fruit11.png
+size:2048,2048
+filter:Linear,Linear
+pma:true
+emotion_insideBox
+bounds:1039,1156,440,233
+emotion_lose
+bounds:2,164,487,188
+emotion_merge
+bounds:2,2,450,160
+watermelon
+bounds:2,354,1035,1035
+offsets:1,1,1037,1037

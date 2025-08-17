@@ -1,0 +1,9 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/global-style.uss?fileID=7433441132597879392&amp;guid=f109b89f01f5bc547ab4f1d77a9651fa&amp;type=3#global-style" />
+    <engine:VisualElement style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Texture2D/BG.png?fileID=2800000&amp;guid=d30b4354a46590e41ac9d119f24c1619&amp;type=3#BG&quot;); align-items: center; justify-content: center; color: rgb(40, 40, 40);">
+        <engine:VisualElement class="frame-title" style="min-width: 250px; -unity-slice-scale: 0.3px; bottom: 119px;">
+            <engine:Label text="Fruit Fusion Fun" name="title" style="-unity-font-definition: url(&quot;project://database/Library/unity%20default%20resources?fileID=10102&amp;guid=0000000000000000e000000000000000&amp;type=0#LegacyRuntime&quot;); -unity-font-style: bold; color: rgb(144, 98, 80); -unity-slice-left: 0; -unity-slice-right: 0; -unity-text-align: upper-center; font-size: 18%;" />
+        </engine:VisualElement>
+        <engine:Button name="play-button" text="Play Now" class="play-button play-button-show" style="-unity-font-style: bold; color: rgb(250, 226, 176); font-size: 14%; width: 145px; height: 65px; bottom: 173px; position: absolute;" />
+    </engine:VisualElement>
+</engine:UXML>
